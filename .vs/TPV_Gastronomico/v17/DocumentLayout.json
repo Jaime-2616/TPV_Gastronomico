@@ -1,0 +1,298 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Jaime\\DI\\TPV_Gastronomico\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|d:\\jaime\\di\\tpv_gastronomico\\tpv_gastronomico\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|solutionrelative:tpv_gastronomico\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|d:\\jaime\\di\\tpv_gastronomico\\tpv_gastronomico\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|solutionrelative:tpv_gastronomico\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|d:\\jaime\\di\\tpv_gastronomico\\tpv_gastronomico\\views\\usuarioswindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|solutionrelative:tpv_gastronomico\\views\\usuarioswindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|d:\\jaime\\di\\tpv_gastronomico\\tpv_gastronomico\\views\\stockwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|solutionrelative:tpv_gastronomico\\views\\stockwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|d:\\jaime\\di\\tpv_gastronomico\\tpv_gastronomico\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|solutionrelative:tpv_gastronomico\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|d:\\jaime\\di\\tpv_gastronomico\\tpv_gastronomico\\views\\usuarioswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|solutionrelative:tpv_gastronomico\\views\\usuarioswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|d:\\jaime\\di\\tpv_gastronomico\\tpv_gastronomico\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|solutionrelative:tpv_gastronomico\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|d:\\jaime\\di\\tpv_gastronomico\\tpv_gastronomico\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|solutionrelative:tpv_gastronomico\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|d:\\jaime\\di\\tpv_gastronomico\\tpv_gastronomico\\views\\stockwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|solutionrelative:tpv_gastronomico\\views\\stockwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|d:\\jaime\\di\\tpv_gastronomico\\tpv_gastronomico\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|solutionrelative:tpv_gastronomico\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|d:\\jaime\\di\\tpv_gastronomico\\tpv_gastronomico\\utils\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|solutionrelative:tpv_gastronomico\\utils\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|d:\\jaime\\di\\tpv_gastronomico\\tpv_gastronomico\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|solutionrelative:tpv_gastronomico\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|d:\\jaime\\di\\tpv_gastronomico\\tpv_gastronomico\\services\\stockservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|solutionrelative:tpv_gastronomico\\services\\stockservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|d:\\jaime\\di\\tpv_gastronomico\\tpv_gastronomico\\data\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|solutionrelative:tpv_gastronomico\\data\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|d:\\jaime\\di\\tpv_gastronomico\\tpv_gastronomico\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|solutionrelative:tpv_gastronomico\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|d:\\jaime\\di\\tpv_gastronomico\\tpv_gastronomico\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|solutionrelative:tpv_gastronomico\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|d:\\jaime\\di\\tpv_gastronomico\\tpv_gastronomico\\tpv_gastronomico.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{16B51A0A-ECF7-434A-97E4-4FBADC64708F}|TPV_Gastronomico\\TPV_Gastronomico.csproj|solutionrelative:tpv_gastronomico\\tpv_gastronomico.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuariosWindow.xaml",
+              "DocumentMoniker": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Views\\UsuariosWindow.xaml",
+              "RelativeDocumentMoniker": "TPV_Gastronomico\\Views\\UsuariosWindow.xaml",
+              "ToolTip": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Views\\UsuariosWindow.xaml",
+              "RelativeToolTip": "TPV_Gastronomico\\Views\\UsuariosWindow.xaml",
+              "ViewState": "AgIAACoAAAAAAAAAAIAwwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-14T12:37:14.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StockWindow.xaml",
+              "DocumentMoniker": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Views\\StockWindow.xaml",
+              "RelativeDocumentMoniker": "TPV_Gastronomico\\Views\\StockWindow.xaml",
+              "ToolTip": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Views\\StockWindow.xaml",
+              "RelativeToolTip": "TPV_Gastronomico\\Views\\StockWindow.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-14T12:33:27.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Models\\User.cs",
+              "RelativeDocumentMoniker": "TPV_Gastronomico\\Models\\User.cs",
+              "ToolTip": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Models\\User.cs",
+              "RelativeToolTip": "TPV_Gastronomico\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T11:52:23.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UsuariosWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Views\\UsuariosWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TPV_Gastronomico\\Views\\UsuariosWindow.xaml.cs",
+              "ToolTip": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Views\\UsuariosWindow.xaml.cs",
+              "RelativeToolTip": "TPV_Gastronomico\\Views\\UsuariosWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T11:40:23.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UsuarioService.cs",
+              "DocumentMoniker": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Services\\UsuarioService.cs",
+              "RelativeDocumentMoniker": "TPV_Gastronomico\\Services\\UsuarioService.cs",
+              "ToolTip": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Services\\UsuarioService.cs",
+              "RelativeToolTip": "TPV_Gastronomico\\Services\\UsuarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T11:39:37.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TPV_Gastronomico\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\MainWindow.xaml.cs",
+              "RelativeToolTip": "TPV_Gastronomico\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T10:18:45.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "TPV_Gastronomico\\MainWindow.xaml",
+              "ToolTip": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\MainWindow.xaml",
+              "RelativeToolTip": "TPV_Gastronomico\\MainWindow.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-11T10:18:41.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StockWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Views\\StockWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TPV_Gastronomico\\Views\\StockWindow.xaml.cs",
+              "ToolTip": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Views\\StockWindow.xaml.cs",
+              "RelativeToolTip": "TPV_Gastronomico\\Views\\StockWindow.xaml.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAuwEkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T10:18:05.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StockService.cs",
+              "DocumentMoniker": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Services\\StockService.cs",
+              "RelativeDocumentMoniker": "TPV_Gastronomico\\Services\\StockService.cs",
+              "ToolTip": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Services\\StockService.cs",
+              "RelativeToolTip": "TPV_Gastronomico\\Services\\StockService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T10:17:07.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Views\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "TPV_Gastronomico\\Views\\LoginWindow.xaml",
+              "ToolTip": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Views\\LoginWindow.xaml",
+              "RelativeToolTip": "TPV_Gastronomico\\Views\\LoginWindow.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-10T12:23:14.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Views\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TPV_Gastronomico\\Views\\LoginWindow.xaml.cs",
+              "ToolTip": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Views\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "TPV_Gastronomico\\Views\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T12:19:11.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "TPV_Gastronomico\\Services\\AuthService.cs",
+              "ToolTip": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Services\\AuthService.cs",
+              "RelativeToolTip": "TPV_Gastronomico\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T11:56:55.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Utils\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "TPV_Gastronomico\\Utils\\PasswordHasher.cs",
+              "ToolTip": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Utils\\PasswordHasher.cs",
+              "RelativeToolTip": "TPV_Gastronomico\\Utils\\PasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T11:54:02.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TPV_Gastronomico.csproj",
+              "DocumentMoniker": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\TPV_Gastronomico.csproj",
+              "RelativeDocumentMoniker": "TPV_Gastronomico\\TPV_Gastronomico.csproj",
+              "ToolTip": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\TPV_Gastronomico.csproj",
+              "RelativeToolTip": "TPV_Gastronomico\\TPV_Gastronomico.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-10T11:53:46.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\App.xaml.cs",
+              "RelativeDocumentMoniker": "TPV_Gastronomico\\App.xaml.cs",
+              "ToolTip": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\App.xaml.cs",
+              "RelativeToolTip": "TPV_Gastronomico\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T11:50:54.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\App.xaml",
+              "RelativeDocumentMoniker": "TPV_Gastronomico\\App.xaml",
+              "ToolTip": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\App.xaml",
+              "RelativeToolTip": "TPV_Gastronomico\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-10T11:50:52.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DatabaseContext.cs",
+              "DocumentMoniker": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Data\\DatabaseContext.cs",
+              "RelativeDocumentMoniker": "TPV_Gastronomico\\Data\\DatabaseContext.cs",
+              "ToolTip": "D:\\Jaime\\DI\\TPV_Gastronomico\\TPV_Gastronomico\\Data\\DatabaseContext.cs",
+              "RelativeToolTip": "TPV_Gastronomico\\Data\\DatabaseContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T11:49:58.714Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
